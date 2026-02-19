@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex de Projetos | Knabben19</title>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="pokeball-header">
+        <div class="header-content">
+            <h1>Treinador Knabben19</h1>
+            <p>Mestre em Desenvolvimento de Software</p>
+        </div>
+    </header>
+
+    <main>
+        <section id="sobre">
+            <h2>Sobre o Treinador</h2>
+            <p>Sou um desenvolvedor apaixonado por criar soluções eficientes e capturar os melhores códigos. Tenho experiência na jornada do desenvolvimento web e backend, lidando com bancos de dados relacionais e não-relacionais. Estou sempre buscando evoluir minhas habilidades para a próxima forma!</p>
+        </section>
+
+        <section id="habilidades">
+            <h2>Minhas Insígnias (Habilidades)</h2>
+            <div class="skills-container">
+                <div class="skill-category type-water">
+                    <h3>🌊 Frontend</h3>
+                    <ul>
+                        <li>HTML5 + CSS3 + JavaScript</li>
+                        <li>React.js</li>
+                    </ul>
+                </div>
+                <div class="skill-category type-fire">
+                    <h3>🔥 Backend</h3>
+                    <ul>
+                        <li>Node.js</li>
+                        <li>Java</li>
+                        <li>Python</li>
+                        <li>C#</li>
+                        <li>TypeScript</li>
+                    </ul>
+                </div>
+                <div class="skill-category type-electric">
+                    <h3>⚡ Ferramentas</h3>
+                    <ul>
+                        <li>Linha de Comando</li>
+                        <li>Git & GitHub</li>
+                        <li>GitHub Pages</li>
+                        <li>Render</li>
+                    </ul>
+                </div>
+                <div class="skill-category type-grass">
+                    <h3>🍃 Idiomas</h3>
+                    <ul>
+                        <li>Português (Nativo)</li>
+                        <li>Inglês (Avançado)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="projetos">
+            <div class="controls">
+    <select id="language-filter">
+        <option value="all">Todas as Linguagens</option>
+    </select>
+
+    <div class="views">
+        👁️ Visualizações do Site: <span id="view-count">0</span>
+    </div>
+</div>
+
+<div id="language-stats" class="language-stats"></div>
+
+            <h2>Pokédex de Repositórios</h2>
+            <p>Aqui estão os projetos capturados diretamente do meu GitHub:</p>
+            <div id="repos-container" class="repos-grid">
+                <p class="loading">Acessando o PC do Bill (Carregando projetos)...</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Desenvolvido com 🔴⚪ por <a href="https://github.com/knabben19" target="_blank">Knabben19</a>.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
